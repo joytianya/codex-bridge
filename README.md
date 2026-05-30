@@ -1,5 +1,11 @@
 # codex-bridge
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
+<p align="center">
+  <img src="assets/logo.png" alt="codex-bridge logo" width="280">
+</p>
+
 Use Codex Desktop with a local or custom OpenAI-compatible API provider while keeping ChatGPT-authenticated plugins, WHAM/Chrome plugin flows, mobile remote control, and SSH remote servers working.
 
 `codex-bridge` does not ship a modified Codex app. It patches your locally installed Codex Desktop bundle on your machine, reuses your existing `~/.codex/auth.json` ChatGPT login state for plugin/mobile authentication, and leaves model calls pointed at your configured provider.
@@ -24,6 +30,14 @@ Requirements:
 - Codex CLI available as `codex`
 - Node.js and `npx`
 - A valid Codex/ChatGPT login so `~/.codex/auth.json` exists
+
+`~/.codex/auth.json` is created by the normal Codex login flow. Run:
+
+```bash
+codex login
+```
+
+Then complete the browser login. Do not create this file manually, share it, or commit it.
 
 Clone and enter the project:
 
@@ -145,4 +159,3 @@ This project does patch your local Codex Desktop bundle. Re-run `./scripts/fix-a
 ## Status
 
 Early open-source extraction from a working local setup. Expect Codex Desktop bundle changes to require patch pattern updates.
-
