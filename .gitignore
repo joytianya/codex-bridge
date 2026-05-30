@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+*.log
+tmp/
+dist/
+coverage/
+.env
+auth.json
+remote-hosts.txt
+

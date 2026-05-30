@@ -1,0 +1,12 @@
+# Example Codex provider config.
+# Copy the relevant parts into ~/.codex/config.toml and adjust for your provider.
+
+model_provider = "custom"
+model = "gpt-5.5"
+model_reasoning_effort = "xhigh"
+
+[model_providers.custom]
+name = "Custom OpenAI-compatible provider"
+base_url = "https://your-provider.example.com/codex/v1"
+env_key = "CODEX_API_KEY"
+

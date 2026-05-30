@@ -1,0 +1,6 @@
+# One SSH alias per line.
+# These aliases must already exist in ~/.ssh/config.
+
+my-server-alias
+another-server
+

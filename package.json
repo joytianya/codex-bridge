@@ -1,0 +1,24 @@
+{
+  "name": "codex-bridge",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Bridge Codex Desktop custom providers with ChatGPT-authenticated plugins and mobile remote control.",
+  "scripts": {
+    "test": "node --test",
+    "check": "npm run test && npm run lint:shell",
+    "lint:shell": "bash -n scripts/*.sh remote/*.sh"
+  },
+  "keywords": [
+    "codex",
+    "codex-desktop",
+    "plugins",
+    "remote-control",
+    "openai-compatible"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
+
